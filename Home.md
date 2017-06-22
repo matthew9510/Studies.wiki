@@ -8,3 +8,5 @@ Feel free to clone this repository and also suggest changes.
 
 ![git-guide](../Variables/src/Images/git_add.JPG)
 
+![git-guide](Studies/Variables/src/Images/git_add.JPG)
+
