@@ -10,5 +10,5 @@ Feel free to clone this repository and also suggest changes.
 
 ![git-guide]([https://github.com/matthew9510/Studies/Images/git_add.JPG])
 
-![git-guide](Studies/Variables/src/Images/git_add.JPG)
+![git-guide](../Variables/Images/git_add.JPG)
 
