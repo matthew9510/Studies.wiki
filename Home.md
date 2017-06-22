@@ -5,6 +5,8 @@ I will be publishing links to pages with information that goes along with my wor
 Feel free to clone this repository and also suggest changes. 
 ###### Click this link for assistance, it's a super helpful [git-guide](http://rogerdudler.github.io/git-guide/)! 
 
+<img src="git_add.JPG" width="60%">
+
 
 ![git-guide]([https://github.com/matthew9510/Studies/Images/git_add.JPG])
 
