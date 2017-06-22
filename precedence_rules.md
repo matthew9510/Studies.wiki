@@ -1,5 +1,6 @@
 # Precedence Rules
 
+##### [Java File that goes along with this wiki](https://github.com/matthew9510/Studies/blob/master/Variables/src/PrecedenceRules.java)
 ### An expression is a combination of items, like variables, literals, and operators, that  evaluates to a value. 
 #### These expressions can sometimes get tricky depending on what is trying to be achieved. 
 #### Here are some basic things to keep in mind when evaluating expressions. 
