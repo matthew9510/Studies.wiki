@@ -4,5 +4,7 @@
 I will be publishing links to pages with information that goes along with my work.  
 Feel free to clone this repository and also suggest changes. 
 ###### Click this link for assistance, it's a super helpful [git-guide](http://rogerdudler.github.io/git-guide/)! 
-![git-guide](../Images/git_add.JPG)
+
+
+![git-guide](../Variables/src/Images/git_add.JPG)
 
