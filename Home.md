@@ -5,4 +5,4 @@ I will be publishing links to pages with information that goes along with my wor
 Feel free to clone this repository and also suggest changes. 
 ###### Click this link for assistance, it's a super helpful [git-guide](http://rogerdudler.github.io/git-guide/)! 
 
-![Binary](Images/git_add.JPG)
+![Binary](Images/git_add.JPG)  
