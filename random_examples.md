@@ -29,7 +29,7 @@ essentially random, so the program will get a different pseudo-random number seq
 
 
 **An important part of testing or debugging a program is being able to have the program run exactly the same across multiple runs, 
-most programming languages use a pseudo-random number generation approach to solve this problem.
+most programming languages use a pseudo-random number generation approach to solve this problem.**
  
 A pseudo-random number generator produces a specific sequence of numbers based on a seed number, ***AKA*** a channel 
 to receive a specific sequence. A sequence that might seeming random but always being the same for a given seed.
