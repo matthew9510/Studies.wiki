@@ -15,7 +15,7 @@ Brackets **[ ]** or braces **{ }** may NOT be used when calculating exp
 #### Integer Division
 When the operands are **integers**, the division operator **/** performs integer division, throwing away any remainder.
 
-#####Example:
+##### Example:
  
 **24 / 10** - The output would be **2**, where the remainder **4** would be thrown away.
 
@@ -35,7 +35,7 @@ keeping the remainder.
 ### Modulo Operator 
 The modulo operator **%** evaluates to the remainder of the division of two integer operands.
 
-#####Example:
+##### Example:
 
 **24 % 10** - An expression that evaluates to **4**. 
 
