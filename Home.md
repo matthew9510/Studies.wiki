@@ -4,7 +4,7 @@
 Feel free to clone this repository and also suggest changes.
 
 ### Other useful links: 
-* super helpful [Git-guide](http://rogerdudler.github.io/git-guide/)
-* [Changing Git remote URLS](https://help.github.com/articles/changing-a-remote-s-url/) incase you mistype the repository initially
+* Super helpful [Git-guide](http://rogerdudler.github.io/git-guide/)
+* [Changing Git remote URLS](https://help.github.com/articles/changing-a-remote-s-url/), incase you mistype the repository initially
 ### HAPPY HACKING! 
 
