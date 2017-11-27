@@ -1,10 +1,13 @@
-# Welcome, this is the walk through guide to my studies! 
+# Welcome, this is the walkthrough guide to my studies! 
 #### I Hope this guide might be able to keep track of my progress along my coding journey!
 
 Feel free to clone this repository and also suggest changes.
 
 ### Other useful links: 
-* Super helpful [Git-guide](http://rogerdudler.github.io/git-guide/)
+* Multiple programming language [syntax guides](https://learnxinyminutes.com/)
+* Helpful [Git-guide](http://rogerdudler.github.io/git-guide/)
 * [Changing Git remote URLS](https://help.github.com/articles/changing-a-remote-s-url/), incase you mistype the repository initially
+* Thorough [Bash Guide](http://www.tldp.org/LDP/Bash-Beginners-Guide/html/)
+*  [repl.it](repl.it) a powerful and simple online compiler, IDE, interpreter
 ### HAPPY HACKING! 
 
