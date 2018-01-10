@@ -1,3 +1,3 @@
 ``` 'Ctrl' + 'Q' ``` **<--**  Quick Information
 
-```'Ctrl' + 'Shift' + 'A' ``` **<--**  search for commands and settings across all menus and tools.
+```'Ctrl' + 'Shift' + 'A' ``` **<--**  Search for commands and settings across all menus and tools.
