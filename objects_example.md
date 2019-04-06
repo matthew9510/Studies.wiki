@@ -19,3 +19,5 @@ Object-oriented programming (OOP) is a programming language model organized arou
 For a more in-depth description check out [this link](https://docs.oracle.com/javase/tutorial/java/concepts/index.html)
 
 Check out some of my code that goes alongside this object orientated programming paradigm by clicking [this link](https://github.com/matthew9510/Studies/tree/master/Objects/src/objects_example)
+
+[Checkout a more in depth description of Object Orientated Design Principles](https://github.com/matthew9510/Studies/wiki/ObjectOrientatedProgramming)
