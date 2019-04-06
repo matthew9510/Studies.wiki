@@ -14,6 +14,9 @@ Inheritance can be defined as the process where one class acquires the propertie
 
 The class which inherits the properties of other is known as subclass (derived class, child class) and the class whose properties are inherited is known as superclass (base class, parent class).
 
+**Keywords: extends**
+
+
 #### Polymorphism
 Polymorphism is the ability of an object to take on many forms. The most common use of polymorphism in OOP occurs when a parent class reference is used to refer to a child class object.
 
@@ -23,6 +26,8 @@ It is important to know that the only possible way to access an object is throug
 
 A reference variable can refer to any object of its declared type or any subtype of its declared type. A reference variable can be declared as a class or interface type.
 
+**Keywords: Is-A**
+
 #### Abstraction
 Abstraction is the quality of dealing with ideas rather than events. 
 
@@ -30,11 +35,23 @@ Abstraction is a process of hiding the implementation details from the user, onl
 
 For example, when you consider the case of e-mail, complex details such as what happens as soon as you send an e-mail, the protocol your e-mail server uses are hidden from the user. Therefore, to send an e-mail you just need to type the content, mention the address of the receiver, and click send.
 
-#### Encapsulation
+**Keywords: abstract, extends**
 
+#### Encapsulation
 Encapsulation in Java is a mechanism of wrapping the data (variables) and code acting on the data (methods) together as a single unit. In encapsulation, the variables of a class will be hidden from other classes, and can be accessed only through the methods of their current class. Therefore, it is also known as data hiding.
 
+**Keywords: getters and setters**
 
+#### Interfaces 
+An interface is a reference type in Java. It is similar to class. It is a collection of abstract methods. A class implements an interface, thereby inheriting the abstract methods of the interface.
+
+Along with abstract methods, an interface may also contain constants, default methods, static methods, and nested types. Method bodies exist only for default methods and static methods.
+
+Writing an interface is similar to writing a class. But a class describes the attributes and behaviors of an object. And an interface contains behaviors that a class implements.
+
+Unless the class that implements the interface is abstract, all the methods of the interface need to be defined in the class.
+
+**Keywords: interface, implements**
 #### Resources 
 
 - [Basic OOP concepts](https://www.youtube.com/playlist?list=PL8rcHwQO3nbJIIEJH58PUHNBv_VxfJGgb)
@@ -44,4 +61,5 @@ Encapsulation in Java is a mechanism of wrapping the data (variables) and code a
 - [Polymorphism](https://www.tutorialspoint.com/java/java_polymorphism.htm)
 - [Abstraction](https://www.tutorialspoint.com/java/java_abstraction.htm)
 - [Encapsulation](https://www.tutorialspoint.com/java/java_encapsulation.htm)
+-[Interfaces](https://www.tutorialspoint.com/java/java_interfaces.htm)
 
