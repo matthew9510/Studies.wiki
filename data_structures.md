@@ -12,7 +12,7 @@
 - Removal is linear
 - Insertion is quadratic 
 
-####LIST API
+#### LIST API
 ```PushFront(Key)``` add to front
 
 ```Key TopFront()``` return front item
