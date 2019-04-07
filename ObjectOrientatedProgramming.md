@@ -2,7 +2,9 @@
 
 [Checkout the code that goes along this readme](https://github.com/matthew9510/Studies/tree/master/ObjectOrientatedProgramming)
 
-[Checkout the driver to run the program example](https://github.com/matthew9510/Studies/blob/master/ObjectOrientatedProgramming/Zoo.java)
+[Checkout the driver to run the Zoo program example](https://github.com/matthew9510/Studies/blob/master/ObjectOrientatedProgramming/ZooProgramExample/Zoo.java)
+
+[Checkout the driver to run the Television program example](https://github.com/matthew9510/Studies/blob/master/ObjectOrientatedProgramming/TelevisionProgramExample/Program.java)
 
 ### What is Object Orientated Programming?
 
